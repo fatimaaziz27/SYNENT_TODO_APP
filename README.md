@@ -1,28 +1,28 @@
 # To-Do List Web App
 
-A clean, responsive to-do list built with HTML, CSS and vanilla JavaScript. Tasks are saved in the browser, so they are still there after a refresh.
+A clean, responsive to-do list application built with HTML, CSS, and vanilla JavaScript. Tasks are saved in the browser using LocalStorage, so they remain available after refreshing the page.
 
 ## Project Overview
 
-This is Task 5 of the Synent Technologies Web Development and Designing Internship. The goal was to build a working productivity tool without any framework, library or backend.
+This is Task 5 of the Synent Technologies Web Development and Designing Internship. The goal was to build a functional productivity tool using core web technologies without any frameworks, libraries, or backend.
 
 ## Features
 
-- Add tasks with the Add button or the Enter key
-- Empty and space-only tasks are rejected
+- Add tasks using the Add button or Enter key
+- Reject empty and space-only tasks
 - Mark tasks as completed or pending
-- Delete single tasks
-- Total, pending and completed counts
-- Filters: All, Active, Completed
-- Clear all completed tasks, with a confirmation
-- Messages for an empty list or an empty filter
-- Tasks saved with LocalStorage
+- Delete individual tasks
+- Display total, pending, and completed task counts
+- Filter tasks by All, Active, and Completed
+- Clear all completed tasks with confirmation
+- Display messages when the task list or filtered list is empty
+- Save tasks using LocalStorage
 - Responsive layout and keyboard support
 
 ## Technologies Used
 
 - HTML5
-- CSS3 (Flexbox, Grid, custom properties, media queries)
+- CSS3 (Flexbox, Grid, custom properties, and media queries)
 - JavaScript (ES6+, no libraries)
 
 ## Folder Structure
@@ -36,54 +36,63 @@ synent-task5-todoapp-fatima/
 │   └── script.js
 ├── assets/
 │   └── screenshots/
+│       ├── desktop.jpeg
+│       └── mobile.jpeg
 ├── README.md
 └── .gitignore
 ```
 
 ## Screenshots
 
-_Screenshots will be added to `assets/screenshots/`._
+### Desktop Preview
 
-| Desktop | Mobile |
-| --- | --- |
-| _Coming soon_ | _Coming soon_ |
+![To-Do App Desktop Preview](assets/screenshots/desktop.jpeg)
+
+### Mobile Preview
+
+![To-Do App Mobile Preview](assets/screenshots/mobile.jpeg)
 
 ## Run Locally
 
 1. Clone the repository:
-   `git clone https://github.com/YOUR-USERNAME/synent-task5-todoapp-fatima.git`
-2. Open the folder in VS Code.
+
+   ```bash
+   git clone https://github.com/fatimaaziz27/synent-task5-todoapp-fatima.git
+   ```
+
+2. Open the project folder in VS Code.
 3. Install the **Live Server** extension.
-4. Right-click `index.html` and choose **Open with Live Server**.
+4. Right-click `index.html` and select **Open with Live Server**.
 
-## How LocalStorage Works Here
+## How LocalStorage Works
 
-- All tasks are kept in an array of objects: `{ id, text, completed }`.
-- LocalStorage stores only text, so the array is saved with `JSON.stringify` under the key `synent-todo-tasks`.
-- When the page opens, `JSON.parse` turns the text back into an array.
-- Every add, complete or delete saves the array again.
-- Missing or damaged data is ignored, so the app still opens.
+- Tasks are managed using an array of objects containing `id`, `text`, and `completed` properties.
+- The array is converted into a JSON string using `JSON.stringify()`.
+- The JSON string is saved in LocalStorage under the key `synent-todo-tasks`.
+- When the page loads, `JSON.parse()` converts the saved data back into an array.
+- Adding, completing, or deleting tasks updates the saved data.
+- Missing or damaged saved data is handled so the application can still open.
 
-The data stays in one browser on one device. Clearing the browser's site data removes it.
+**Note:** Tasks are stored locally in the browser on the current device. Clearing the browser's site data will remove them.
 
 ## Live Demo
 
-_Link will be added after deployment._
+[View the To-Do List Web App](https://fatimaaziz27.github.io/synent-task5-todoapp-fatima/)
 
 ## GitHub Repository
 
-https://github.com/YOUR-USERNAME/synent-task5-todoapp-fatima
+[View Source Code on GitHub](https://github.com/fatimaaziz27/synent-task5-todoapp-fatima)
 
 ## Internship Information
 
 - **Company:** Synent Technologies
 - **Program:** Web Development and Designing Internship
-- **Task:** Task 5 - To-Do App
+- **Task:** Task 5 – To-Do App
 
 ## What I Learned
 
-- Creating and updating page elements with DOM methods
-- Handling many items with one listener (event delegation)
-- Saving and loading data with LocalStorage and JSON
-- Showing user input safely with `textContent`
-- Building a responsive, keyboard-friendly layout
+- Creating and updating page elements using DOM methods
+- Handling multiple items with event delegation
+- Saving and loading data using LocalStorage and JSON
+- Displaying user input safely using `textContent`
+- Building a responsive and keyboard-friendly layout
